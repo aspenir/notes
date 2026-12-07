@@ -1,7 +1,7 @@
 ### Maximum power transfer theorem
 A cell transfers the most power to a load when the load's resistance is equal to its own internal resistance.
 
-Proof:
+*Proof*:
 $$\begin{align}
 P&=I^2R \\
 I&=\frac{\epsilon}{R+r} \\
@@ -10,7 +10,7 @@ P&=\left( \frac{\epsilon}{R+r} \right)^2R \\
 \frac{\delta P}{\delta R}&=\frac{\epsilon^{2}(r-R)}{(R+r)^3} \\ 
 \frac{\epsilon^{2}(r-R)}{(R+r)^3} &=0 \\
 \text{assuming }&\epsilon\neq 0, r\neq 0 \\
-\frac{\delta P}{\delta R}&=0 \text{ when }R=r \text{ or }R\approx \infty \\
+\frac{\delta P}{\delta R}&=0 \text{ when }R=r \text{ or }R\to\infty \\
 \frac{\delta P^2}{\delta^2 R}&=\frac{2\epsilon^{2}(R-2r)}{(R+r)^4} \\
 \frac{\delta P^2}{\delta^{2}R}\Big|_{R=r}&=\frac{2\epsilon^{2}(r-2r)}{(r+r)^4} \\
 &=-\frac{2\epsilon^{2}r}{16r^4}  \\ 

@@ -16,6 +16,7 @@ x=\left\{kT_c>y>0: T_c \right\} | dashed | #57b4a0
 
 (4.5, 4.5*k) | label:(Normal Conductor) | #64a9c0
 (2, 0) | label:(Superconductor) | #fd96a9
+(T_c, 0) | label: Tc | #fd96a9
 ```
 This property allows superconductors to generate extremely powerful magnetic fields through the Meissner effect, making them useful in MRI scanners, particle accelerators, and really strong electromagnets.
 ### Discovery

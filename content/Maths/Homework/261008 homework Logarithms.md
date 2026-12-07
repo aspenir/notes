@@ -49,7 +49,8 @@ x&=\frac{\log_{10} y}{2}-\log_{10} 3 \\
 &=\frac{1}{2} \log_{10}y - \frac{1}{2}\log_{10} 3^2 \\
 &=\frac{1}{2} \log_{10} (\frac{1}{9}y)
 \end{align}$$
-4. Given that $\ln x=p+2, \ln y=3p$, find $\ln(xy)$
+- Should be $\frac{1}{2}\log_{10}\left( \frac{1}{3}x \right)$, not sure why
+3. Given that $\ln x=p+2, \ln y=3p$, find $\ln(xy)$
 $$\begin{align}
 \ln(xy)&=\ln(x)+\ln(y) \\
 &=p+2 + 3p \\
@@ -101,7 +102,7 @@ y &=10^{-2/3} \\
 6. Sketch $y=a^x, a>1$, $y=2b^x, 0<b<1$
 
  ![InkDrawing](<Ink/Drawing/2026.10.10 - 12.46pm.svg>) [Edit Drawing](https://youtu.be/2arL1jh8ihA?type=inkDrawing&width=500&aspectRatio=1.778&viewBoxX=0&viewBoxY=0&viewBoxW=2000&viewBoxH=1125)
-The curves intebrsect at $P$, prove that $P_{x}=\frac{1}{\log_{2}a-\log_{2}b}$
+The curves intersect at $P$, prove that $P_{x}=\frac{1}{\log_{2}a-\log_{2}b}$
 $$\begin{align}
 a^x&=2b^x \\
 \log_{2}(a^x)&=\log_{2}(2)+\log_{2}(b^x) \\
@@ -149,3 +150,4 @@ c&=\log_{10} a \\
 &\approx 10^{1.8} \\
 &\approx 63.18
 \end{align}$$
+- _with reference to the model - GIVE ITS DEFINITION, NOT ITS VALUE!_
